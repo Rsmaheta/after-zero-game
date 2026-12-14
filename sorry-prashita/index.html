@@ -26,7 +26,34 @@ section{padding:88px 0;border-top:1px solid var(--line)}.sectiontop{display:flex
 .hero .hint{margin-top:32px}
 .art,.hero img,.hero picture{display:none!important}
 @media(max-width:720px){.hero{min-height:78svh;padding:58px 0 64px}}
-</style></head><body><div class="progress" id="progress"></div><div class="grain"></div><main>
+
+/* Midnight romance — dark editorial palette */
+:root{--bg:#100d14;--panel:#1b1520;--paper:#f4eaf0;--muted:#b7a6b2;--line:#d7b4c51f;--lime:#d58ca6;--gold:#d7b88f}
+body{background:var(--bg);color:var(--paper)}
+body:before{background:radial-gradient(ellipse at 78% 8%,#8d4d7040,transparent 38%),radial-gradient(ellipse at 8% 78%,#624b6b35,transparent 36%),radial-gradient(ellipse at 50% 55%,#24192d55,transparent 62%)}
+.grain{opacity:.055}
+.nav{color:#b9a7b4}.nav b,.tag,.tile .n{color:#dfa0b5}
+.lead,.tile p,.end p{color:#c2b1bd}
+.hint,.num,.footer{color:#988696}
+.art{display:none!important}
+.actionzone{border-color:#d7b4c522}
+.actionzone>p{color:#b7a6b2}
+.btn{background:linear-gradient(135deg,#bd718f,#8e4d70);border-color:#d58ca6;color:#fff8fb;box-shadow:0 10px 34px #9a52752e}
+.btn:hover{box-shadow:0 14px 42px #9a527544}
+.time,.reveal{background:#1b1520;color:#e5a9bd;border-color:#9d657c88}
+.time:hover{border-color:#d7b88f}
+.growth-note{color:#e5a9bd!important}
+.tile{background:linear-gradient(145deg,#211925,#18131d);border-color:#d58ca626;box-shadow:0 16px 42px #00000025}
+.tile:after{color:#d58ca612}
+.letter{background:linear-gradient(145deg,#241b27,#1b1520);color:#f4eaf0;border-color:#d7b4c533;box-shadow:0 25px 70px #00000045}
+.letter p{color:#d2c2cc}
+.letter .sign{color:#e3a3b8}
+.reveal{background:transparent}
+.end h2 em{color:#e0a0b7}
+.progress{background:linear-gradient(90deg,#9b5d83,#e0a0b7,#d7b88f)}
+.footer{border-color:#d7b4c522}
+::selection{background:#8e4d70;color:#fff}
+\n</style></head><body><div class="progress" id="progress"></div><div class="grain"></div><main>
 <nav class="nav"><span>R + P / a little universe</span><b>made for Prashita ↗</b></nav>
 <header class="hero"><div><div class="tag">01 — wait, don't close this yet</div><h1>Hey,<br><em>Prashita.</em></h1><p class="lead">Do din ho gaye tumhari photo dekhe aur tumse baat kiye bina. Mujhe tumhari bahut yaad aa rahi hai. Jo baat hui, usmein meri bhi feelings thi — par main nahi chahta ki hamari narazgi hum dono ke beech itni doori bana de.</p><div class="hint">there's more below · take a little look ↓</div></div></div></header>
 <div class="actionzone"><div class="small">02 — one tiny interaction</div><h2>Before you go…</h2><p>Choose honestly. I'll respect it. ♡</p><div class="buttons"><button class="btn" id="sorry" onclick="saySorry()">Sorry, sorry! ♡</button><button class="btn time" id="time" onclick="needTime()">I need time…</button></div><p class="growth-note" id="growth" aria-live="polite"></p></div>
